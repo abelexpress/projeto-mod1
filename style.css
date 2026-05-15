@@ -1,0 +1,181 @@
+* {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+body {
+  padding-top: 120px;
+  color: #000000;
+  background: linear-gradient(to bottom, #f8fafc, #e2e8f0);
+}
+header {
+  background: #0404d9;
+  background: linear-gradient(
+    90deg,
+    rgba(4, 4, 217, 1) 0%,
+    rgba(4, 4, 143, 1) 100%
+  );
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+nav {
+  display: flex;
+  gap: 20px;
+}
+nav a {
+  text-decoration: none;
+  color: #ffffff;
+  background-color: blue;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 10px 15px;
+  border-radius: 5px;
+}
+nav a:hover {
+  background-color: darkblue;
+  color: #ffffff;
+  animation: pulse 2s ease-in-out infinite;
+  box-shadow: 0 0 15px #40586f;
+}
+section {
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: auto;
+  scroll-margin-top: 100px;
+  border-bottom: 1px solid #dbeafe;
+}
+section h1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 36px;
+  color: #333333;
+}
+section h2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  color: #333333;
+  margin-top: 20px;
+}
+p {
+  font-weight: bold;
+  font-size: 28px;
+  line-height: 1.4;
+  color: #555555;
+  justify-content: center;
+  text-align: center;
+  margin-top: 20px;
+}
+footer {
+  background: linear-gradient(90deg, #0f172a, #1e293b);
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  border-radius: 10px;
+}
+footer p,
+footer h2 {
+  color: white;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  padding: 20px;
+  gap: 10px;
+  text-align: center;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.imagem {
+  width: 100%;
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+}
+.imagem.um {
+  background-image: url(imagens/Desenvolvedor.jpg);
+}
+.imagem.dois {
+  background-image: url(imagens/nubank.png);
+}
+.imagem.tres {
+  background-image: url(imagens/github.png);
+}
+.imagem.quatro {
+  background-image: url(imagens/netflixlogo.webp);
+}
+.whatsapp {
+  position: fixed;
+
+  bottom: 20px;
+  right: 20px;
+
+  width: 60px;
+  height: 60px;
+
+  background-color: #25d366;
+
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+
+  transition: 0.3s;
+
+  z-index: 1000;
+}
+.whatsapp i {
+  color: white;
+  font-size: 32px;
+}
+.whatsapp:hover {
+  transform: scale(1.1);
+
+  box-shadow: 0 0 20px #25d366;
+}
+/* Animação */
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
